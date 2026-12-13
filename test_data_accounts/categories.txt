@@ -1,0 +1,15 @@
+All|Food
+Food|Groceries
+Food|Dining Out
+All|Transport
+Transport|Fuel
+Transport|Public Transport
+All|Bills
+Bills|Electricity
+Bills|Internet
+Bills|Rent
+All|Education
+All|Entertainment
+All|Health
+All|Shopping
+All|Other

@@ -1,0 +1,13 @@
+2026-12-13 13:14|admin|Logged in
+2026-12-13 13:14|sara|Account created
+2026-12-13 13:14|admin|Logged out
+2026-12-13 13:14|sara|Logged in
+2026-12-13 13:14|sara|Monthly budget set to 2000.00
+2026-12-13 13:14|sara|Added expense #1 (Groceries, 250.00)
+2026-12-13 13:14|sara|Added expense #2 (Fuel, 1200.00)
+2026-12-13 13:14|sara|Added expense #3 (Dining Out, 90.00)
+2026-12-13 13:14|sara|Edited expense #1
+2026-12-13 13:14|sara|Deleted expense #2
+2026-12-13 13:14|sara|Logged out
+2026-12-13 13:14|admin|Logged in
+2026-12-13 13:14|admin|Deleted user sara
