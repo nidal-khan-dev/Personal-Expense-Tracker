@@ -1,4 +1,4 @@
-// ExpenseManager : undo (stack).
+// ExpenseManager part 4: undo (stack).
 #include "ExpenseManager.h"
 #include "Utils.h"
 

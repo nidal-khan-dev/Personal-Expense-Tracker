@@ -1,4 +1,5 @@
 #pragma once
+// Our own resizable array (replaces std::vector).
 template <typename T>
 class DynamicArray {
     T* data_;
@@ -29,17 +30,17 @@ public:
     }
     ~DynamicArray() { delete[] data_; }
 
-    void push(const T& v) {                      
+    void push(const T& v) {                       // O(1) amortized
         if (size_ == cap_) reserve(cap_ * 2);
         data_[size_++] = v;
     }
-    void insertAt(int i, const T& v) {           
+    void insertAt(int i, const T& v) {            // O(n)
         if (size_ == cap_) reserve(cap_ * 2);
         for (int k = size_; k > i; --k) data_[k] = data_[k - 1];
         data_[i] = v;
         ++size_;
     }
-    void removeAt(int i) {                       
+    void removeAt(int i) {                        // O(n)
         for (int k = i; k < size_ - 1; ++k) data_[k] = data_[k + 1];
         --size_;
     }
@@ -47,5 +48,5 @@ public:
     const T& operator[](int i) const { return data_[i]; }
     int size() const { return size_; }
     bool empty() const { return size_ == 0; }
-    void clear() { size_ = 0; }
+    void clear() { size = 0; }
 };

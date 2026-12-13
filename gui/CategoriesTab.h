@@ -25,3 +25,4 @@ private:
     QComboBox* parent_;
     QLineEdit* name_;
 };
+
