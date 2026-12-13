@@ -1,6 +1,6 @@
 
 #include <cstdio>
-#include "linkedlist.h"
+#include "LinkedList.h"
 #include "Stack.h"
 
 static int failed = 0;
