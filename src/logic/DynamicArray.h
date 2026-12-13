@@ -48,5 +48,5 @@ public:
     const T& operator[](int i) const { return data_[i]; }
     int size() const { return size_; }
     bool empty() const { return size_ == 0; }
-    void clear() { size = 0; }
+    void clear() { size_ = 0; }
 };
