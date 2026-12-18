@@ -1,5 +1,5 @@
 #pragma once
-// Small helper functions shared by all windows (header only, pure C++ / Qt API).
+// Small helper functions shared by all windows 
 // The look of the application is set with QStyle + QPalette + QFont only.
 #include <QApplication>
 #include <QColor>
