@@ -8,23 +8,7 @@
 #include "HashMap.h"
 #include "CategoryTree.h"
 
-// All the application logic. The GUI only calls this class.
-//   Array        -> expenses_ (kept sorted by id, binary search)
-//   Linked list  -> history_ (doubly linked, newest first)
-//   Stack        -> undo_
-//   Queue        -> pending_ (pending / planned expenses)
-//   Hash map     -> users_, category totals in reports
-//   Tree         -> tree_ (categories)
-//   Sorting      -> merge sort / insertion sort
-//   Files        -> load() / save()
-//
-// The member functions are written in six files (one per feature):
-//   ExpenseManager_Storage.cpp   constructor, load(), save(), log()
-//   ExpenseManager_Accounts.cpp  register / login / roles / budget / delete user
-//   ExpenseManager_Expenses.cpp  add / edit / delete / search / sort
-//   ExpenseManager_Undo.cpp      undo
-//   ExpenseManager_Pending.cpp   pending queue
-//   ExpenseManager_Reports.cpp   reports, categories, history
+
 class ExpenseManager {
 public:
     explicit ExpenseManager(const std::string& dataDir);  

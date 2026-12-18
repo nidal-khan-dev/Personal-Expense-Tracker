@@ -1,4 +1,4 @@
-// ExpenseManager part 5: pending (planned) expenses (queue).
+
 #include "ExpenseManager.h"
 #include "Utils.h"
 

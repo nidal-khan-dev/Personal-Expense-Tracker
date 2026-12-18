@@ -1,4 +1,4 @@
- // ExpenseManager part 1: constructor, file loading / saving and the history log.
+ // ExpenseManager constructor, file loading / saving and the history log.
 #include "ExpenseManager.h"
 #include "Sorting.h"
 #include "Utils.h"

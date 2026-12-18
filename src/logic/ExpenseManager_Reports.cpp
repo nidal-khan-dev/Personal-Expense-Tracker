@@ -1,4 +1,4 @@
-// ExpenseManager part 6: monthly reports (hash map + tree), categories and history.
+//  monthly reports (hash map + tree), categories and history.
 #include "ExpenseManager.h"
 #include "Sorting.h"
 #include "Utils.h"

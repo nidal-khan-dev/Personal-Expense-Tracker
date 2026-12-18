@@ -5,7 +5,7 @@
 #include "Models.h"
 
 // General tree: "All" -> categories -> sub-categories.
-// Traversals are recursive.
+
 class CategoryTree {
 public:
     struct Node {
@@ -23,11 +23,11 @@ public:
     bool add(const std::string& parent, const std::string& name);
     bool contains(const std::string& name) const;
 
-    // pre-order traversal: name + depth of every node
+    // pre-order traversal
     void flatten(DynamicArray<ReportRow>& out) const;
     // name of a category and all its descendants
     void subtreeNames(const std::string& name, DynamicArray<std::string>& out) const;
-    // totals rolled up from children to parents (post-order recursion)
+    // post-order recursion
     double rollup(const HashMap<double>& totals, DynamicArray<ReportRow>& out) const;
     // "parent|child" lines for saving
     void toLines(DynamicArray<std::string>& out) const;

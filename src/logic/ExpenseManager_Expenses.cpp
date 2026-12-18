@@ -1,4 +1,4 @@
-// ExpenseManager part 3: add / edit / delete (dynamic array + binary search), search and sorting.
+
 #include "ExpenseManager.h"
 #include "Sorting.h"
 #include "Utils.h"
@@ -29,9 +29,9 @@ void sortExpenses(DynamicArray<Expense>& list, int mode) {
     }
 }
 
-}  // namespace
+} 
 
-// ------------------------------------------------------------------ expenses
+
 
 int ExpenseManager::indexOfId(int id) const {                // binary search, O(log n)
     int lo = 0, hi = expenses_.size() - 1;

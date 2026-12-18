@@ -1,11 +1,11 @@
-// ExpenseManager part 2: user accounts (hash map), login, roles, budget.
+
 #include "ExpenseManager.h"
 #include "Sorting.h"
 #include "Utils.h"
 
 using std::string;
 
-// ------------------------------------------------------------------ accounts
+
 
 bool ExpenseManager::registerUser(const string& name, const string& pass, string& err) {
     string n = util::trim(name);
